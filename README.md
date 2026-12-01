@@ -2,7 +2,7 @@
 
 Progressive Web App de gestión de historiales clínicos para una ONG médica que opera en Camboya. En uso real sobre el terreno.
 
-🔗 **Demo:** [sauce2.netlify.app](https://sauce2.netlify.app)
+🔗 **Demo:** [sauce2.netlify.app](https://saucemedicos.netlify.app/)
 
 ---
 
